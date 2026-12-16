@@ -14,11 +14,11 @@ Holds a degree in network engineering and is additionally certified in server in
 
 ## 01 / Independent research + development
 
-Architecture + high-performance & distributed computing. Artificial intelligence and autonomous software engineering.
+Systems architecture + high-performance & distributed computing. Artificial intelligence and autonomous software engineering.
 
-Developing an autonomous isolated analysis environment for malware + cryptographic recovery; evidenced and independently verified through agentic-loop.
+Developing an autonomous isolated analysis environment for malware + cryptographic recovery; hypothesized, evidenced, then independently verified through agentic-loop. 
 
-Designing a multi-model development environment in which autonomous agents implement, test and review software against established architectural and design specifications.
+Designing a multi-model development platform in which autonomous agents implement, test and review software against established architectural and design specifications.
 
 ## 02 / Open source
 
